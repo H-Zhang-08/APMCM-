@@ -1,0 +1,23 @@
+{
+  "累积耗氧量": {
+    "global_mad": 887.23,
+    "n_outlier": 0,
+    "idx": [],
+    "raw": [],
+    "clean": []
+  },
+  "CO2": {
+    "global_mad": 3.06,
+    "n_outlier": 0,
+    "idx": [],
+    "raw": [],
+    "clean": []
+  },
+  "CO": {
+    "global_mad": 15.22,
+    "n_outlier": 0,
+    "idx": [],
+    "raw": [],
+    "clean": []
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "Attachment 10. Heat No. 6C02108": {
+    "累积耗氧量": {
+      "hampel": 0,
+      "iso": 0
+    },
+    "CO2": {
+      "hampel": 15,
+      "iso": 0
+    },
+    "CO": {
+      "hampel": 6,
+      "iso": 0
+    }
+  },
+  "Attachment 2. Heat No. 6B03206": {
+    "累积耗氧量": {
+      "hampel": 0,
+      "iso": 0
+    },
+    "CO2": {
+      "hampel": 29,
+      "iso": 0
+    },
+    "CO": {
+      "hampel": 19,
+      "iso": 0
+    }
+  },
+  "Attachment 3. Heat No. 6B03270": {
+    "累积耗氧量": {
+      "hampel": 0,
+      "iso": 0
+    },
+    "CO2": {
+      "hampel": 17,
+      "iso": 2
+    },
+    "CO": {
+      "hampel": 15,
+      "iso": 0
+    }
+  },
+  "Attachment 4. Heat No. 6B03271": {
+    "累积耗氧量": {
+      "hampel": 0,
+      "iso": 0
+    },
+    "CO2": {
+      "hampel": 30,
+      "iso": 0
+    },
+    "CO": {
+      "hampel": 25,
+      "iso": 2
+    }
+  },
+  "Attachment 5. Heat No. 6C02057": {
+    "累积耗氧量": {
+      "hampel": 0,
+      "iso": 0
+    },
+    "CO2": {
+      "hampel": 5,
+      "iso": 4
+    },
+    "CO": {
+      "hampel": 4,
+      "iso": 2
+    }
+  },
+  "Attachment 6. Heat No. 6C02058": {
+    "累积耗氧量": {
+      "hampel": 0,
+      "iso": 0
+    },
+    "CO2": {
+      "hampel": 12,
+      "iso": 0
+    },
+    "CO": {
+      "hampel": 9,
+      "iso": 3
+    }
+  },
+  "Attachment 7. Heat No. 6C02059": {
+    "累积耗氧量": {
+      "hampel": 0,
+      "iso": 0
+    },
+    "CO2": {
+      "hampel": 20,
+      "iso": 1
+    },
+    "CO": {
+      "hampel": 18,
+      "iso": 1
+    }
+  },
+  "Attachment 8. Heat No. 6C02060": {
+    "累积耗氧量": {
+      "hampel": 0,
+      "iso": 0
+    },
+    "CO2": {
+      "hampel": 26,
+      "iso": 1
+    },
+    "CO": {
+      "hampel": 20,
+      "iso": 1
+    }
+  },
+  "Attachment 9. Heat No. 6C02107": {
+    "累积耗氧量": {
+      "hampel": 0,
+      "iso": 0
+    },
+    "CO2": {
+      "hampel": 22,
+      "iso": 0
+    },
+    "CO": {
+      "hampel": 7,
+      "iso": 0
+    }
+  },
+  "附件1.炉号-6B03205": {
+    "累积耗氧量": {
+      "hampel": 0,
+      "iso": 0
+    },
+    "CO2": {
+      "hampel": 18,
+      "iso": 0
+    },
+    "CO": {
+      "hampel": 19,
+      "iso": 1
+    }
+  }
+}

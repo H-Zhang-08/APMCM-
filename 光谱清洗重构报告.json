@@ -1,0 +1,92 @@
+[
+  {
+    "attachment": "Attachment 10. Heat No. 6C02108.xlsb",
+    "heat": "6C02108",
+    "rows": 1461,
+    "bad_points": 581,
+    "bad_frac": 0.00019427104388419037,
+    "noise_raw": 143.8122,
+    "noise_recon": 64.77550000000262
+  },
+  {
+    "attachment": "Attachment 2. Heat No. 6B03206.xlsb",
+    "heat": "6B03206",
+    "rows": 1311,
+    "bad_points": 244,
+    "bad_frac": 9.092206525744918e-05,
+    "noise_raw": 109.71239999999999,
+    "noise_recon": 37.559199999999045
+  },
+  {
+    "attachment": "Attachment 3. Heat No. 6B03270.xlsb",
+    "heat": "6B03270",
+    "rows": 1413,
+    "bad_points": 128,
+    "bad_frac": 4.4253738490138505e-05,
+    "noise_raw": 97.85159999999999,
+    "noise_recon": 32.37010000000022
+  },
+  {
+    "attachment": "Attachment 4. Heat No. 6B03271.xlsb",
+    "heat": "6B03271",
+    "rows": 1420,
+    "bad_points": 200,
+    "bad_frac": 6.880560352835135e-05,
+    "noise_raw": 97.85159999999999,
+    "noise_recon": 32.864300000000576
+  },
+  {
+    "attachment": "Attachment 5. Heat No. 6C02057.xlsb",
+    "heat": "6C02057",
+    "rows": 775,
+    "bad_points": 266,
+    "bad_frac": 0.00016767259719179916,
+    "noise_raw": 143.8122,
+    "noise_recon": 64.98730000000359
+  },
+  {
+    "attachment": "Attachment 6. Heat No. 6C02058.xlsb",
+    "heat": "6C02058",
+    "rows": 1343,
+    "bad_points": 1158,
+    "bad_frac": 0.0004212255480933724,
+    "noise_raw": 103.782,
+    "noise_recon": 38.72409999999945
+  },
+  {
+    "attachment": "Attachment 7. Heat No. 6C02059.xlsb",
+    "heat": "6C02059",
+    "rows": 1555,
+    "bad_points": 700,
+    "bad_frac": 0.00021991244343145093,
+    "noise_raw": 140.84699999999998,
+    "noise_recon": 62.65750000000008
+  },
+  {
+    "attachment": "Attachment 8. Heat No. 6C02060.xlsb",
+    "heat": "6C02060",
+    "rows": 1373,
+    "bad_points": 614,
+    "bad_frac": 0.00021846405536889648,
+    "noise_raw": 146.7774,
+    "noise_recon": 65.44620000000029
+  },
+  {
+    "attachment": "Attachment 9. Heat No. 6C02107.xlsb",
+    "heat": "6C02107",
+    "rows": 1459,
+    "bad_points": 614,
+    "bad_frac": 0.00020558680467545914,
+    "noise_raw": 136.39919999999998,
+    "noise_recon": 59.303999999998645
+  },
+  {
+    "attachment": "附件1.炉号-6B03205.xlsb",
+    "heat": "6B03205",
+    "rows": 1479,
+    "bad_points": 283,
+    "bad_frac": 9.347606434720512e-05,
+    "noise_raw": 80.0604,
+    "noise_recon": 26.157299999999275
+  }
+]
