@@ -3,7 +3,7 @@ Data.7z
 Data/
 ML数据/
 光谱_清洗结果/
-光谱_重构结果/
+光谱_重构结果/*.npy
 *.xlsb
 *.npy
 *.zip
